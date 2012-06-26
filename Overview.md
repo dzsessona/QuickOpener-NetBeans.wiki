@@ -1,6 +1,6 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
 
-![Plugin toolbar](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot4.png)
+![Plugin toolbar](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot4.png)&nbsp;
 ![Plugin toolbar small](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot5.png)
 
 Sometimes you want to explore a particular file that you are editing in NetBeans on your file system browser, or launch a command in a terminal to do something . So without opening a new program, finding the path on the properties of the selected file, and than using it, the pluging bring these three main action:
