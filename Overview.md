@@ -9,15 +9,15 @@ This plugins brings to your NetBeans six action, three of them always available 
 
 _When the selection has a valid file:_
 
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **Open the default OS shell** on the location of the file (or its folder) selected.
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **Open the file system browser** on the location of the file (or its folder) selected.
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **Copy to the clipboard** the path of the file selected.
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal.png)&nbsp; **Open the default OS shell** on the location of the file (or its folder) selected.
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/folder-documents-icon.png)&nbsp; **Open the file system browser** on the location of the file (or its folder) selected.
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/path.png)&nbsp; **Copy to the clipboard** the path of the file selected.
 
 _Always enabled:_
 
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **Launch a shell command** (with parameters, customizable on preferences)
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **FileSystem browser on any location** (favorites, customizable on preferences)
-* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png) **Open a shell on any location** (favorites, customizable on preferences)
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/run.png)&nbsp; **Launch a shell command** (with parameters, customizable on preferences)
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/folder-documents-icon-cu.png)&nbsp; **FileSystem browser on any location** (favorites, customizable on preferences)
+* ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png)&nbsp; **Open a shell on any location** (favorites, customizable on preferences)
 
 
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
