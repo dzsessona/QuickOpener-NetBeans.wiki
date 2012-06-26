@@ -1,9 +1,12 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
 
+Sometimes while programming in NetBeans you want to explore a particular file that you are editing on the file system browser, or maybe launch a command in a terminal to do something with it.
+
 ![Plugin toolbar](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot4.png)&nbsp;
 ![Plugin menu](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot6.png)
 
-Sometimes you want to explore a particular file that you are editing in NetBeans on your file system browser, or launch a command in a terminal to do something . So without opening a new program, finding the path on the properties of the selected file, and than using it, the pluging bring these three main action:
+This plugins brings to your NetBeans five action that allow you to:
+
 <br><br>
 When a node that has an associated file is selected or active in NetBeans:
 <br><br>
