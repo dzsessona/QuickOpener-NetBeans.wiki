@@ -9,7 +9,7 @@ This plugins brings to your NetBeans six action, three of them always available 
 
 **When the selection has a valid file:**
 
-1. **Open the default OS shell** on the location of the file (or its folder) selected.
+**1. Open the default OS shell** on the location of the file (or its folder) selected.
 2. **Open the file system browser** on the location of the file (or its folder) selected.
 3. **Copy to the clipboard** the path of the file selected.
 
