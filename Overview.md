@@ -19,5 +19,5 @@ _Always enabled:_
 * ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/folder-documents-icon-cu.png)&nbsp; **FileSystem browser on any location** (favorites, customizable on preferences)
 * ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png)&nbsp; **Open a shell on any location** (favorites, customizable on preferences)
 
-
+<br/><br/>
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
