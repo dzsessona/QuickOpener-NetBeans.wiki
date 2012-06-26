@@ -7,6 +7,8 @@ Sometimes while programming in NetBeans you want to explore a particular file th
 
 This plugins brings to your NetBeans six action, three of them always available and three of them available when the selected node has a file assiociated with it. In particular:
 
+**When the selection has a valid file:**
+
 1. <b>Open the default OS shell</b> on the location of the folder containing the file.<br>
 When a node that has an associated file is selected or active in NetBeans:
 <br><br>
