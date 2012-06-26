@@ -9,15 +9,15 @@ This plugins brings to your NetBeans six action, three of them always available 
 
 _When the selection has a valid file:_
 
-1. **Open the default OS shell** on the location of the file (or its folder) selected.
-2. **Open the file system browser** on the location of the file (or its folder) selected.
-3. **Copy to the clipboard** the path of the file selected.
+*  **Open the default OS shell** on the location of the file (or its folder) selected.
+*  **Open the file system browser** on the location of the file (or its folder) selected.
+*  **Copy to the clipboard** the path of the file selected.
 
 _Always enabled:_
 
-4. **Launch a shell command** (with parameters, customizable on preferences)
-5. **FileSystem browser on any location** (favorites, customizable on preferences)
-6. **Open a shell on any location** (favorites, customizable on preferences)
+* **Launch a shell command** (with parameters, customizable on preferences)
+* **FileSystem browser on any location** (favorites, customizable on preferences)
+* **Open a shell on any location** (favorites, customizable on preferences)
 
 
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
