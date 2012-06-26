@@ -1,12 +1,14 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
 
 ### NetBeans 7.2.x
-[QuickOpener-NetBeans-7.2.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-nb-7.2.x.nbm) (31Kb)
+[QuickOpener-NetBeans-7.2.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-nb-7.2.x.nbm) (31Kb uploaded 26/06/2012)
 
 ### NetBeans 7.1.x
-[QuickOpener-NetBeans-7.1.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-nb-7.1.x.nbm)
+[QuickOpener-NetBeans-7.1.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-nb-7.1.x.nbm) (31Kb uploaded 26/06/2012)
+
 
 ### Latest and greatest (version in development)
-[QuickOpener-NetBeans-unstable.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-unstable.nbm)
+[QuickOpener-NetBeans-unstable.nbm](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/quickopener-unstable.nbm) (31Kb uploaded 26/06/2012)
+
 
 <br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
