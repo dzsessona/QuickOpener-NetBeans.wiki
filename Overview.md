@@ -9,3 +9,5 @@ The plugin is not OS agnostic, so for the moment the OS supported are:<br><br>
 -) <b>Windows</b><br>
 -) <b>Mac OS</b><br>
 -) <b>Linux</b> (gnome, kde, lxde, xfce)<br><br>
+
+[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
