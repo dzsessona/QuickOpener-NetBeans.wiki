@@ -14,6 +14,8 @@ This plugins brings to your NetBeans six action, three of them always available 
 3. **Copy to the clipboard** the path of the file selected.
 
 **Always enabled:**
+
+4. **Launch a shell command** (with parameters, customizable on preferences)
 4. **Open the default OS shell** on the location of the file (or its folder) selected.
 5. **Open the file system browser** on the location of the file (or its folder) selected.
 6. **Copy to the clipboard** the path of the file selected.
