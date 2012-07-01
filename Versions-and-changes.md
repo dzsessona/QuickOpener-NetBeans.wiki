@@ -1,6 +1,12 @@
 The numbers of the version follow the convention YY.MM for example the version 12.06 means it was released on June 2012.
 
 ### 12.07
+* Added custom command launcher [#4 custom commands](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/4)
+* Added parameters on commands (${param1}...${param6})
+* Logic for ${currentFile} and ${currentFolder}
+* Made a preference page to appear on tools -> preferences -> quickopener
+* Loading and storing preferences (folders and commands)
+
 ### 12.06
 * Made the toolbar indipendent
 * Added action to open file system on a custom location
