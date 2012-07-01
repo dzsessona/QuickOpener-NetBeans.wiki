@@ -2,6 +2,12 @@ The numbers of the version follow the convention YY.MM for example the version 1
 
 ### 12.07
 ### 12.06
+* Made the toolbar indipendent
+* Added action to open file system on a custom location
+* Added action to open a shell on a custom location
+* Fixed issue [#1 path action](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/1)
+* Fixed issue [#2 io exception on Desktop.OPEN](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/2)
+* Fixed issue [#3 linux + gnome](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/3)
 ### 12.05
-
+* Initial version, uploaded to NetBeans plugins portal.
 <br/><br/>
