@@ -1,6 +1,6 @@
 [Overview](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Overview)<br/>
 [Selection enabled actions](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions)
-1. * [Open file in shell](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions#wiki-shell)
+       [Open file in shell](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions#wiki-shell)
 * [Open file in FileSystem](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions#wiki-filesystem)
 * [Copy path to clipboard](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions#wiki-copypath)
 
