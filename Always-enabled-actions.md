@@ -1,3 +1,4 @@
+[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/><br/>
 ## <a name="command" class="anchor" href="#command"><span class="mini-icon mini-icon-link"></span></a>Open command
 
 to be filled<br/>
@@ -34,3 +35,5 @@ to be filled<br/>
 to be filled<br/>
 to be filled<br/>
 to be filled<br/>
+
+<br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
