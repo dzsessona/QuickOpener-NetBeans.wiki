@@ -18,4 +18,5 @@ The numbers of the version follow the convention YY.MM for example the version 1
 
 ### 12.05
 * Initial version, uploaded to NetBeans plugins portal.
+
 <br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
