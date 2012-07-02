@@ -1,3 +1,5 @@
+[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/><br/>
+
 ## <a name="shell" class="anchor" href="#shell"><span class="mini-icon mini-icon-link"></span></a>Open in shell...
 
 to be filled<br/>
@@ -34,3 +36,5 @@ to be filled<br/>
 to be filled<br/>
 to be filled<br/>
 to be filled<br/>
+
+<br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
