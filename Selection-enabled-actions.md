@@ -1,24 +1,36 @@
 ## <a name="shell" class="anchor" href="#shell"><span class="mini-icon mini-icon-link"></span></a>Open in shell...
 
-to be filled
-...
-...
-...
-...
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
 
 ## <a name="filesystem" class="anchor" href="#filesystem"><span class="mini-icon mini-icon-link"></span></a>Open in file system...
 
-to be filled
-...
-...
-...
-...
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
 
 
 ## <a name="copypath" class="anchor" href="#copypath"><span class="mini-icon mini-icon-link"></span></a>Copy path
 
-to be filled
-...
-...
-...
-...
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
+to be filled<br/>
