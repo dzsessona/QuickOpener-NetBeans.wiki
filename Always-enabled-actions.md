@@ -25,21 +25,21 @@ Obviously you can type the location that you want to open manually directly in t
 <br/><br/>
 
 
-
 ## <a name="shell" class="anchor" href="#shell"><span class="mini-icon mini-icon-link"></span></a>Open shell in...
 
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
+At any time you can click on this action ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/terminal-cu.png)&nbsp; that you can find in the drop down button of the toolbar. **This action will allow you to open your file system default shell in any location of your choice**.<br/><br/>
+![Terminal action](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot11.PNG)&nbsp;<br/><br/>
+Obviously you can type the location that you want to open manually directly in the text field, but you can also select some pre-determined locations (**just click on any blue text to set the path**), in particular, referring to the screenshot:<br/><br/>
+**1. The folder associated to the currently selected node.** Note that this path will be available only if there is a valid selection, and if the selection has a file associated with it. Also a valid selection is set to be valid when only one node is selected in the package or file explorer.<br/>
+**2. The root folder of the main project.** Note that this path will be available only if the main project has been set in your NetBeans session.<br/>
+**3. The NetBeans settings folder.** This path will always be available.<br/>
+**4. A custom, set in favourites, location.** This path is part of my settings, and is just a folder where I like to keep my temporary backups of my java files. So, to run a command in this folder in no time, an action that I do several times a day, I can just click on this path and press the ok button. My shell opens up on this location and I am able to run a previously save jar.<br/>
+**5. Another custom, set in favourites, location.** <br/>
+**6. Another custom, set in favourites, location.** <br/>
+**7. Another custom, set in favourites, location.** <br/><br/>
+
+**There is no limitation on the number of favourites location you can have**, please view the page [Preferences and settings](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Preferences) to see how to add favourites location. Also scroll over the little blue "i" icon for a quick tip.<br/>
+
+<br/><br/>
 
 <br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
