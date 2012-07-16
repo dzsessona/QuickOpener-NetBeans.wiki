@@ -26,7 +26,7 @@ Obviously you can type the location that you want to open manually directly in t
 
 
 
-## <a name="shell" class="anchor" href="#shell"><span class="mini-icon mini-icon-link"></span></a>Open shell
+## <a name="shell" class="anchor" href="#shell"><span class="mini-icon mini-icon-link"></span></a>Open shell in...
 
 to be filled<br/>
 to be filled<br/>
