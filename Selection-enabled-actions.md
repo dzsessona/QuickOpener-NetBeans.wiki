@@ -27,20 +27,10 @@ If you are editing a file the current file is the file you are editing, otherwis
 * _LINUX_XFCE_ &nbsp;&nbsp;&nbsp;(pcmanfm )
 
 <br/><br/>
-## <a name="copypath" class="anchor" href="#copypath"><span class="mini-icon mini-icon-link"></span></a>Copy path
+## <a name="copypath" class="anchor" href="#copypath"><span class="mini-icon mini-icon-link"></span></a>Copy path to the clipboard...
 
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
-to be filled<br/>
+Whenever your selection has a file associated with it you can click on this action ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/path.png)&nbsp; **to copy the path of the selected file in the clipboard of your operating system**.<br/><br/>
+If you are editing a file the current file is the file you are editing, otherwise if you are in the project explorer for example, the current file is the file (or folder) associated with the selected node. By the way the action is set to be enabled only when a single node is selected.<br/><br/>
+![Terminal action](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot9.PNG)&nbsp;<br/><br/>
 
 <br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
