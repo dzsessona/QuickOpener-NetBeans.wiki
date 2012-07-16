@@ -14,9 +14,11 @@ In particular **you can add parameters to your command**: <br/>
 * **${currentFolder}** the folder associated with the current selection<br/> 
 <br/>
 Considering this, in the example the following command will be executed: <br/> 
-cmd /c start copy C:\Users\sessonad\Documents\QuickOpener-NetBeans\QuickOpener-NetBeans\QuickOpener\qoscreenshots\shot13.png C:\Develop\backup
+_**cmd /c start copy C:\Users\sessonad\Documents\QuickOpener-NetBeans\QuickOpener-NetBeans\QuickOpener\src\com\sessonad\quickopener\actions\popup\DialogCustomCommandRun.java C:\Develop\backup**_
 <br/><br/>
 
+**It saved me a lot of time just typing the command!** Now that you know how it works you can write your own commands, the limit is the fantasy and the number of parameters (6 for the moment) but **be careful: I am not responsible if you format your entire hard drive!!!**
+<br/><br/>
 ## <a name="filesystem" class="anchor" href="#filesystem"><span class="mini-icon mini-icon-link"></span></a>Open FileSystem in...
 
 At any time you can click on this action ![icon](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/folder-documents-icon-cu.png)&nbsp; that you can find in the drop down button of the toolbar. **This action will allow you to open your file system browser in any location of your choice**.<br/><br/>
