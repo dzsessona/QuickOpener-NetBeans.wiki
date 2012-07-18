@@ -5,6 +5,7 @@ The numbers of the version follow the convention YY.MM for example the version 1
 * Wiki completed
 * Plugin signed
 * Fixed selection error [#5 selection error](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/5)
+* Fixed param alignment [#7 params align](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/7)
 * Added custom command launcher [#4 custom commands](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/4)
 * Added parameters on commands (${param1}...${param6})
 * Logic for ${currentFile} and ${currentFolder}
