@@ -1,4 +1,5 @@
 <br/>[**Overview**](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Overview)<br/>
+[**Video introduction**](http://www.youtube.com/watch?v=DHfdV9eDRPo)<br/>
 [**Preferences and settings**](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Preferences)<br/>
 [**Selection enabled actions**](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[_Open file in shell_](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Selection-enabled-actions#wiki-shell)<br/>
