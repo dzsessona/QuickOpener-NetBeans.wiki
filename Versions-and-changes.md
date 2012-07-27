@@ -1,6 +1,12 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/><br/>
 The numbers of the version follow the convention YY.MM for example the version 12.06 means it was released on June 2012.
 
+### 12.08
+* Redesigned the preferences of the plugin and categorization of options ([#11](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/11))
+* Fixed bug on linux - kde switched to dolphin ([#9](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/9))
+* Custom path separator ([#10](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/10))
+* Using NetBeans Dialogues API 
+
 ### 12.07
 * Wiki completed
 * Plugin signed
