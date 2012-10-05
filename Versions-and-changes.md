@@ -1,6 +1,14 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/><br/>
 The numbers of the version follow the convention YY.MM for example the version 12.06 means it was released on June 2012.
 
+### 12.09
+* Fixed run command dialogue ([#12](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/12))
+* Added a 'browse' button to set the favourite places ([#15](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/15))
+* Added in customization a way to run a different shell ([#16](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/16))
+* Reimplemented the shortcuts, now the user can modify the key bindings, added an action for setting the default command to be run when pressing alt - 7 ([#17](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/17)),([#19](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/19)),([#20](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/20)),([#21](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/21))
+* Added a way to specify the default command in preferences ([#22](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/22))
+
+
 ### 12.08
 * Redesigned the preferences of the plugin and categorization of options ([#11](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/11))
 * Fixed bug on linux - kde switched to dolphin ([#9](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/9))
