@@ -1,6 +1,10 @@
 [Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/><br/>
 The numbers of the version follow the convention YY.MM for example the version 12.06 means it was released on June 2012.
 
+### 12.12
+* Now the actions are working even when within the libraries in the project and files tab ([#6](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/6))
+* Tested for NetBeans 7.3 (Beta 2)
+
 ### 12.09
 * Fixed run command dialogue ([#12](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/12))
 * Added a 'browse' button to set the favourite places ([#15](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/15))
