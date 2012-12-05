@@ -3,6 +3,7 @@ The numbers of the version follow the convention YY.MM for example the version 1
 
 ### 12.12
 * Now the actions are working even when within the libraries in the project and files tab ([#6](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/6))
+* Fixed issue for first and second action ([#24](https://github.com/kinkadzs/QuickOpener-NetBeans/issues/24))
 * Tested for NetBeans 7.3 (Beta 2)
 
 ### 12.09
