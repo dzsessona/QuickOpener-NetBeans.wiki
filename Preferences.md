@@ -1,8 +1,8 @@
-[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)<br/>
+[Back to Index](https://github.com/dzsessona/QuickOpener-NetBeans/wiki/Home)<br/>
 
 You can set your favourite locations and commands at any time navigating in NetBeans in **Tools -> Options -> Miscellaneous ->QuickOpener** , this will open the following dialogue:
 <br/><br/>
-![Terminal action](https://github.com/downloads/kinkadzs/QuickOpener-NetBeans/shot14.PNG)&nbsp;<br/><br/>
+![Terminal action](https://github.com/downloads/dzsessona/QuickOpener-NetBeans/shot14.PNG)&nbsp;<br/><br/>
 There two section in this dialogue, one for the locations and one for the commands. <br/><br/>
 
 There is no limit on the number of custom commands and favorites location you can set. These entries are stored between session using a file _quickopener.properties_ stored in your netbeans settings folder, so yes, you can copy your settings to other NetBeans installations. 
@@ -17,4 +17,4 @@ There is no limit on the number of custom commands and favorites location you ca
 *  You can modify a command simply typing the same name in the description and clicking add. 
 * Or delete it clicking on the button 5. The button 6 will delete (for good) all your custom commands. 
 
-<br/><br/>[Back to Index](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Home)
+<br/><br/>[Back to Index](https://github.com/dzsessona/QuickOpener-NetBeans/wiki/Home)
