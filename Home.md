@@ -10,5 +10,3 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[_Open FileSystem in..._](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Always-enabled-actions#wiki-filesystem)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[_Open shell in..._](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Always-enabled-actions#wiki-shell)<br/>
 [**Versions and changes**](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Versions-and-changes)<br/><br/>
-[**Downloads**](https://github.com/kinkadzs/QuickOpener-NetBeans/wiki/Downloads)
-<br/><br/>
